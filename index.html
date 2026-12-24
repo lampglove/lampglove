@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>باك الدرّاج 2 في 1 – فيلم مضاد للضباب والمطر + قفازات للبرد</title>
 <meta name="description" content="فيلم مضاد للضباب والمطر لزجاج خوذة الموتو مع قفازات للبرد بـ 2900 دج. التوصيل 69 ولاية والدفع عند الاستلام.">
@@ -74,7 +74,7 @@ footer a{color:var(--mut);opacity:.6;font-size:12px}
    <span class="badge">PACK 2 EN 1 🔥</span>
    <h1>شوف الطريق <span>واضح</span><br>ويديك <span>دافيين</span></h1>
    <p class="sub">فيلم مضاد للمطر و الضباب لزجاج خوذة الموتو + قفازات مقاومة للبرد، في طلب واحد.</p>
-   <div class="price"><span class="pr"></span> دج</div>
+   <div class="price"><span class="pr">2900</span> دج</div>
    <p class="note">سعر الباك، ويضاف إليه سعر التوصيل حسب ولايتك.</p>
    <a href="#order" class="btn">اطلب الآن</a>
   </div>
@@ -84,6 +84,23 @@ footer a{color:var(--mut);opacity:.6;font-size:12px}
   </div>
  </section>
 
+ <h2 id="order">اطلب الباك الآن 👇</h2>
+ <form id="form">
+  <label for="n">الاسم الكامل</label><input id="n" name="name" required="" minlength="2" maxlength="80" autocomplete="name">
+  <label for="p">رقم الهاتف</label><input id="p" name="phone" type="tel" dir="ltr" inputmode="numeric" required="" placeholder="0550000000" autocomplete="tel">
+  <label for="wil">الولاية</label><select id="wil" required=""></select>
+  <label for="a">البلدية / العنوان</label><input id="a" name="address" required="" maxlength="200">
+  <label for="dlv">نوع التوصيل</label><select id="dlv"></select>
+  <label for="qty">عدد الباكات</label><select id="qty"><option>1</option><option>2</option><option>3</option></select>
+  <div class="sum">
+   <div><span>سعر المنتج</span><b id="pp">2900 دج</b></div>
+   <div><span>سعر التوصيل</span><b id="sh">—</b></div>
+   <div class="gt"><span>المجموع</span><span id="tot">2900 دج</span></div>
+  </div>
+  <button class="btn">تأكيد الطلب ✅</button>
+ </form>
+ <div class="ok" id="ok">✅ تم تسجيل طلبك، شكراً!<br>سنتصل بك قريباً لتأكيده 📞<br><a class="btn" id="wa" target="_blank" rel="noopener">أرسل الطلب عبر واتساب</a></div>
+
  <h2>المشكل 😤</h2>
  <div class="f problem">
   <img src="img/fog.jpg" alt="ضباب على زجاج الخوذة">
@@ -92,9 +109,9 @@ footer a{color:var(--mut);opacity:.6;font-size:12px}
 
  <h2>واش يجيك في الباك؟</h2>
  <section class="grid">
-  <div class="f"><div class="fimg" id="img-feat1"><img src="img/visor.jpg" alt=""></div><h3>🌫️ فيلم مضاد للمطر و الضباب</h3><ul><li>يقلل تكوّن الضباب على الزجاج</li><li>يساعد قطرات الماء على الانزلاق</li><li>رؤية أوضح في الأيام الباردة والممطرة</li></ul></div>
-  <div class="f"><div class="fimg" id="img-feat2"><img src="img/gloves.jpg" alt=""></div><h3>🧤 قفازات مقاومة للبرد</h3><ul><li>تحمي يديك من البرد أثناء السياقة</li><li>سطح مانع للانزلاق في كف اليد</li><li>خطوط عاكسة على ظهر اليد</li></ul></div>
-  <div class="f"><div class="fimg" id="img-feat3"><img src="img/touch.jpg" alt=""></div><h3>📱 تستعمل الهاتف بلا ما تنحيهم</h3><p>أطراف الأصابع تخدم مع شاشة اللمس، تجاوب على المكالمة وتشوف الخريطة ويديك دافيين.</p></div>
+  <div class="f"><div class="fimg" id="img-feat1"><img src="img/visor.jpg" alt="" loading="lazy"></div><h3>🌫️ فيلم مضاد للمطر و الضباب</h3><ul><li>يقلل تكوّن الضباب على الزجاج</li><li>يساعد قطرات الماء على الانزلاق</li><li>رؤية أوضح في الأيام الباردة والممطرة</li></ul></div>
+  <div class="f"><div class="fimg" id="img-feat2"><img src="img/gloves.jpg" alt="" loading="lazy"></div><h3>🧤 قفازات مقاومة للبرد</h3><ul><li>تحمي يديك من البرد أثناء السياقة</li><li>سطح مانع للانزلاق في كف اليد</li><li>خطوط عاكسة على ظهر اليد</li></ul></div>
+  <div class="f"><div class="fimg" id="img-feat3"><img src="img/touch.jpg" alt="" loading="lazy"></div><h3>📱 تستعمل الهاتف بلا ما تنحيهم</h3><p>أطراف الأصابع تخدم مع شاشة اللمس، تجاوب على المكالمة وتشوف الخريطة ويديك دافيين.</p></div>
  </section>
 
  <div class="banner" id="img-banner"></div>
@@ -113,31 +130,14 @@ footer a{color:var(--mut);opacity:.6;font-size:12px}
  </div>
 
  <h2>أسئلة متكررة</h2>
- <details><summary>قداه السعر؟</summary><p>الباك كامل بـ <span class="pr"></span> دج، ويضاف سعر التوصيل الذي يظهر في استمارة الطلب.</p></details>
+ <details><summary>قداه السعر؟</summary><p>الباك كامل بـ <span class="pr">2900</span> دج، ويضاف سعر التوصيل الذي يظهر في استمارة الطلب.</p></details>
  <details><summary>كيفاش نخلص؟</summary><p>تخلص عند الاستلام، ما تدفع والو مسبقاً.</p></details>
  <details><summary>كيفاش يتأكد الطلب؟</summary><p>بعد تسجيل الطلب نتصلو بك في الهاتف لتأكيده قبل الإرسال.</p></details>
 
  <div class="banner" id="img-order"></div>
- <h2 id="order">اطلب الباك الآن 👇</h2>
- <form id="form">
-  <label for="n">الاسم الكامل</label><input id="n" name="name" required minlength="2" maxlength="80" autocomplete="name">
-  <label for="p">رقم الهاتف</label><input id="p" name="phone" type="tel" dir="ltr" inputmode="numeric" required placeholder="0550000000" autocomplete="tel">
-  <label for="wil">الولاية</label><select id="wil" required></select>
-  <label for="a">البلدية / العنوان</label><input id="a" name="address" required maxlength="200">
-  <label for="dlv">نوع التوصيل</label><select id="dlv"></select>
-  <label for="qty">عدد الباكات</label><select id="qty"><option>1</option><option>2</option><option>3</option></select>
-  <div class="sum">
-   <div><span>سعر المنتج</span><b id="pp"></b></div>
-   <div><span>سعر التوصيل</span><b id="sh"></b></div>
-   <div class="gt"><span>المجموع</span><span id="tot"></span></div>
-  </div>
-  <button class="btn">تأكيد الطلب ✅</button>
- </form>
- <div class="ok" id="ok">✅ تم تسجيل طلبك، شكراً!<br>سنتصل بك قريباً لتأكيده 📞<br><a class="btn" id="wa" target="_blank" rel="noopener">أرسل الطلب عبر واتساب</a></div>
-
  <footer>© جميع الحقوق محفوظة<br><a href="admin.html">الإدارة</a></footer>
 </div>
-<div class="sticky" id="sticky"><a href="#order" class="btn">اطلب الآن – <span class="pr"></span> دج</a></div>
+<div class="sticky" id="sticky"><a href="#order" class="btn">اطلب الآن – <span class="pr">2900</span> دج</a></div>
 
 <script>
 /* ========== ✏️ عدّل هنا ========== */
