@@ -3,206 +3,219 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NightFix – قفازات LED + 4 أنابيب</title>
+<title>باك الدرّاج 2 في 1 – فيلم مضاد للضباب والمطر + قفازات للبرد</title>
+<meta name="description" content="فيلم مضاد للضباب والمطر لزجاج خوذة الموتو مع قفازات للبرد بـ 2900 دج. التوصيل 69 ولاية والدفع عند الاستلام.">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#eef3fb;--card:#ffffff;--txt:#0f172a;--mut:#5b6784;--acc:#1d4ed8;--acc2:#1f9d6b}
-*{box-sizing:border-box;margin:0}
-body::before{content:"";display:block;height:9px;background:repeating-linear-gradient(45deg,#0f172a 0 14px,#60a5fa 14px 28px)}
+:root{--bg:#0d1420;--card:#172133;--line:#2a3852;--txt:#f4f7fc;--mut:#a9b6cf;--yel:#ffd600;--red:#d71920}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
 body{font-family:Cairo,system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.7}
-.wrap{max-width:960px;margin:auto;padding:0 18px}
-.top{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
-.logo{font-weight:900;font-size:22px;color:#0f172a;letter-spacing:.5px}.logo b{color:var(--acc)}
-.lang{background:none;border:1px solid var(--mut);color:var(--txt);padding:4px 14px;border-radius:20px;cursor:pointer;font-family:inherit}
-.hero{display:grid;gap:28px;padding:20px 0 40px}
-@media(min-width:800px){.hero{grid-template-columns:1fr 1fr;align-items:center}}
-h1{font-size:clamp(28px,6vw,46px);line-height:1.25;font-weight:900}
-h1 span{color:var(--acc)}
-.sub{color:var(--mut);margin:12px 0}
-.badge{display:inline-block;background:var(--acc2);color:#fff;font-weight:700;padding:2px 12px;border-radius:20px;font-size:14px}
-.price{font-size:34px;font-weight:900;color:var(--acc);margin:10px 0}
-.price s{font-size:20px;color:var(--mut);margin-inline-start:10px}
-.btn{display:inline-block;background:var(--acc);color:#fff;font-weight:900;font-size:18px;border:0;padding:14px 32px;border-radius:12px;cursor:pointer;text-decoration:none;font-family:inherit;box-shadow:0 0 24px #1d4ed855;animation:pulse 2s infinite}
-@keyframes pulse{50%{box-shadow:0 0 38px #1d4ed8aa}}
-.gallery .main{aspect-ratio:1;background:var(--card);border-radius:20px;overflow:hidden;display:grid;place-items:center;border:1px solid #d5def0}
-.gallery .main img{width:100%;height:100%;object-fit:cover}
-.thumbs{display:flex;gap:10px;margin-top:10px;overflow-x:auto}
-.thumbs img{width:68px;height:68px;object-fit:cover;border-radius:10px;border:2px solid transparent;cursor:pointer;background:var(--card)}
-.thumbs img.on{border-color:var(--acc)}
-h2{text-align:center;font-size:28px;margin:30px 0 16px}
-.feats{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.f{background:var(--card);border:1px solid #d5def0;border-radius:16px;padding:20px}
-.f i{font-style:normal;font-size:34px}
-.f h3{color:var(--acc);margin:6px 0}
-.f p{color:var(--mut);font-size:15px}
-.desc{background:var(--card);border-radius:16px;padding:22px;color:var(--mut);white-space:pre-line}
-.trust{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:24px 0}
-.trust div{background:var(--card);padding:8px 16px;border-radius:30px;font-size:14px}
-form{background:var(--card);border:2px solid var(--acc);border-radius:20px;padding:24px;max-width:520px;margin:auto}
-label{display:block;font-size:14px;margin:12px 0 4px;color:var(--mut)}
-input,select{width:100%;padding:13px;border-radius:10px;border:1px solid #c3d0ea;background:#fff;color:var(--txt);font-family:inherit;font-size:16px}
-form .btn{width:100%;margin-top:18px;animation:none}
-.sum{margin-top:14px;border-top:1px dashed #c3d0ea;padding-top:10px}.sum div{display:flex;justify-content:space-between;padding:3px 0}.sum .gt{font-weight:900;font-size:19px;color:var(--acc);border-top:1px solid #d5def0;margin-top:4px;padding-top:6px}
-.ok{display:none;text-align:center;padding:30px;font-size:20px;color:var(--acc2)}
-footer{text-align:center;color:var(--mut);font-size:13px;padding:30px 0 90px}
-.sticky{position:fixed;inset:auto 0 0 0;background:#eef3fbee;padding:10px;text-align:center;z-index:9;border-top:1px solid #d5def0}
-.sticky .btn{padding:10px 26px;font-size:16px}
-.fimg,.banner,.cgrid{display:block}.fimg:empty,.banner:empty,.cgrid:empty{display:none}
+.wrap{max-width:960px;margin:auto;padding:0 16px}
+.strip{background:var(--red);text-align:center;font-weight:700;font-size:14px;padding:7px 10px}
+.hero{display:grid;gap:24px;padding:22px 0;grid-template-columns:minmax(0,1fr)}
+@media(min-width:800px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}}
+h1{font-size:clamp(28px,7vw,44px);line-height:1.35;font-weight:900}
+h1 span{color:var(--yel)}
+.sub{color:var(--mut);margin:10px 0}
+.badge{display:inline-block;background:var(--red);font-weight:900;padding:2px 14px;border-radius:20px;font-size:14px;margin-bottom:8px}
+.price{display:inline-block;background:var(--yel);color:#111;font-size:40px;font-weight:900;border-radius:14px;padding:0 20px;margin:8px 0}
+.note{font-size:14px;color:var(--mut);margin-bottom:12px}
+.btn{display:inline-block;background:var(--yel);color:#111;font-family:inherit;font-weight:900;font-size:19px;border:0;border-radius:14px;padding:14px 34px;cursor:pointer;text-decoration:none}
+.btn:disabled{opacity:.6}
+.main{aspect-ratio:1;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.main img{width:100%;height:100%;object-fit:cover}
+.thumbs{display:flex;gap:8px;margin-top:8px;overflow-x:auto}
+.thumbs img{width:64px;height:64px;flex:none;object-fit:cover;border-radius:10px;border:3px solid transparent;cursor:pointer}
+.thumbs img.on{border-color:var(--yel)}
+h2{text-align:center;font-size:26px;font-weight:900;margin:36px 0 16px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.f{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.f h3{color:var(--yel);margin-bottom:4px}
+.f p,.f li{color:var(--mut);font-size:15px}
+.f ul{padding-inline-start:20px}
 .fimg img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;margin-bottom:10px}
-.banner img{width:100%;border-radius:16px;margin:16px 0}
-.cgrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:12px}
-.cgrid img{width:100%;border-radius:12px}
+.problem{display:grid;gap:16px;align-items:center}
+@media(min-width:700px){.problem{grid-template-columns:260px 1fr}}
+.problem img{width:100%;border-radius:12px}
+.banner img,.cgrid img{width:100%;border-radius:16px;margin-top:16px}
+.cgrid{display:grid;gap:0 12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.steps{counter-reset:s;list-style:none}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px;display:flex;gap:12px}
+.steps li::before{content:counter(s);flex:none;width:30px;height:30px;line-height:30px;text-align:center;border-radius:50%;background:var(--red);font-weight:900}
+.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:28px;text-align:center}
+.trust div{background:var(--card);border-radius:14px;padding:12px;font-size:14px;font-weight:700}
+@media(min-width:700px){.trust{grid-template-columns:repeat(4,1fr)}}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--mut);margin-top:6px}
+form,.ok{background:#fff;color:#111;border-radius:20px;border:4px solid var(--yel);padding:20px;max-width:520px;margin:auto}
+label{display:block;font-size:14px;font-weight:700;margin:12px 0 4px}
+input,select{width:100%;padding:13px;border-radius:10px;border:1px solid #c3cbda;background:#fff;color:#111;font-family:inherit;font-size:16px}
+.sum{margin-top:16px;border-top:1px dashed #bbb;padding-top:10px}
+.sum div{display:flex;justify-content:space-between}
+.sum .gt{font-size:22px;font-weight:900;color:var(--red)}
+form .btn{width:100%;margin-top:14px;background:var(--red);color:#fff}
+.ok{display:none;text-align:center;font-size:19px;font-weight:700}
+.ok a{display:none;margin-top:14px;background:#1fa855;color:#fff}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:28px 0 100px}
+footer a{color:var(--mut);opacity:.6;font-size:12px}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#0d1420f2;border-top:1px solid var(--line);padding:10px;text-align:center;z-index:9}
+.sticky .btn{width:100%;max-width:520px;font-size:17px;padding:10px}
+.sticky.hide{display:none}
 </style>
 </head>
 <body>
+<div class="strip">🚚 التوصيل 69 ولاية &nbsp;•&nbsp; 💵 الدفع عند الاستلام</div>
 <div class="wrap">
- <div class="top"><div class="logo">🧤 Night<b>Fix</b></div><button class="lang" id="lang">Français</button></div>
 
  <section class="hero">
   <div>
-   <span class="badge" data-t="badge"></span>
-   <h1 data-t="title"></h1>
-   <p class="sub" data-t="sub"></p>
-   <div class="price"><span id="price"></span><s id="old"></s></div>
-   <a href="#order" class="btn" data-t="cta"></a>
+   <span class="badge">PACK 2 EN 1 🔥</span>
+   <h1>شوف الطريق <span>واضح</span><br>ويديك <span>دافيين</span></h1>
+   <p class="sub">فيلم مضاد للمطر و الضباب لزجاج خوذة الموتو + قفازات مقاومة للبرد، في طلب واحد.</p>
+   <div class="price"><span class="pr"></span> دج</div>
+   <p class="note">سعر الباك، ويضاف إليه سعر التوصيل حسب ولايتك.</p>
+   <a href="#order" class="btn">اطلب الآن</a>
   </div>
-  <div class="gallery">
-   <div class="main"><img id="big" alt=""></div>
+  <div>
+   <div class="main"><img id="big" src="img/film.jpg" alt="تركيب الفيلم على زجاج الخوذة"></div>
    <div class="thumbs" id="thumbs"></div>
   </div>
  </section>
 
- <h2 data-t="whyH"></h2>
- <section class="feats">
-  <div class="f"><div class="fimg" id="img-feat1"></div><i>🔦</i><h3 data-t="f1h"></h3><p data-t="f1p"></p></div>
-  <div class="f"><div class="fimg" id="img-feat2"></div><i>🛢️</i><h3 data-t="f2h"></h3><p data-t="f2p"></p></div>
-  <div class="f"><div class="fimg" id="img-feat3"></div><i>📦</i><h3 data-t="f3h"></h3><p data-t="f3p"></p></div>
+ <h2>المشكل 😤</h2>
+ <div class="f problem">
+  <img src="img/fog.jpg" alt="ضباب على زجاج الخوذة">
+  <p>في البرد والمطر يتغطى زجاج الخوذة بالضباب وقطرات الماء، ما تشوفش الطريق مليح، ويديك يجمدو على المقود. <b>الباك هذا يحل المشكلتين.</b></p>
+ </div>
+
+ <h2>واش يجيك في الباك؟</h2>
+ <section class="grid">
+  <div class="f"><div class="fimg" id="img-feat1"><img src="img/visor.jpg" alt=""></div><h3>🌫️ فيلم مضاد للمطر و الضباب</h3><ul><li>يقلل تكوّن الضباب على الزجاج</li><li>يساعد قطرات الماء على الانزلاق</li><li>رؤية أوضح في الأيام الباردة والممطرة</li></ul></div>
+  <div class="f"><div class="fimg" id="img-feat2"><img src="img/gloves.jpg" alt=""></div><h3>🧤 قفازات مقاومة للبرد</h3><ul><li>تحمي يديك من البرد أثناء السياقة</li><li>سطح مانع للانزلاق في كف اليد</li><li>خطوط عاكسة على ظهر اليد</li></ul></div>
+  <div class="f"><div class="fimg" id="img-feat3"><img src="img/touch.jpg" alt=""></div><h3>📱 تستعمل الهاتف بلا ما تنحيهم</h3><p>أطراف الأصابع تخدم مع شاشة اللمس، تجاوب على المكالمة وتشوف الخريطة ويديك دافيين.</p></div>
  </section>
 
  <div class="banner" id="img-banner"></div>
 
- <h2 data-t="descH"></h2>
- <div class="desc" id="desc"></div>
+ <h2>طريقة تركيب الفيلم</h2>
+ <ol class="steps">
+  <li>نظّف زجاج الخوذة مليح وخليه ينشف.</li>
+  <li>انزع طبقة الحماية من الفيلم.</li>
+  <li>ضع الفيلم بداية من الوسط.</li>
+  <li>اضغط بلطف من الوسط نحو الأطراف باش تخرّج فقاعات الهواء.</li>
+ </ol>
  <div class="cgrid" id="img-content"></div>
 
  <div class="trust">
-  <div data-t="t1"></div><div data-t="t2"></div><div data-t="t3"></div><div data-t="t4"></div>
+  <div>🚚 التوصيل 69 ولاية</div><div>💵 الدفع عند الاستلام</div><div>🛡️ ضمان الجودة</div><div>↩️ إمكانية الاستبدال</div>
  </div>
 
+ <h2>أسئلة متكررة</h2>
+ <details><summary>قداه السعر؟</summary><p>الباك كامل بـ <span class="pr"></span> دج، ويضاف سعر التوصيل الذي يظهر في استمارة الطلب.</p></details>
+ <details><summary>كيفاش نخلص؟</summary><p>تخلص عند الاستلام، ما تدفع والو مسبقاً.</p></details>
+ <details><summary>كيفاش يتأكد الطلب؟</summary><p>بعد تسجيل الطلب نتصلو بك في الهاتف لتأكيده قبل الإرسال.</p></details>
+
  <div class="banner" id="img-order"></div>
- <h2 id="order" data-t="orderH"></h2>
+ <h2 id="order">اطلب الباك الآن 👇</h2>
  <form id="form">
-  <label data-t="lName"></label><input name="name" required>
-  <label data-t="lPhone"></label><input name="phone" type="tel" required pattern="[0-9+ ]{9,15}">
-  <label data-t="lWilaya"></label><select name="wilaya" id="wil"></select>
-  <label data-t="lAddr"></label><input name="address" required>
-  <label data-t="lDelivery"></label><select name="delivery" id="dlv"></select>
-  <label data-t="lQty"></label>
-  <select name="qty" id="qty"><option>1</option><option>2</option><option>3</option></select>
-  <div class="sum"><div><span data-t="pProd"></span><b id="pp"></b></div><div><span data-t="pShip"></span><b id="sh"></b></div><div class="gt"><span data-t="total"></span><span id="tot"></span></div></div>
-  <button class="btn" data-t="submit"></button>
+  <label for="n">الاسم الكامل</label><input id="n" name="name" required minlength="2" maxlength="80" autocomplete="name">
+  <label for="p">رقم الهاتف</label><input id="p" name="phone" type="tel" dir="ltr" inputmode="numeric" required placeholder="0550000000" autocomplete="tel">
+  <label for="wil">الولاية</label><select id="wil" required></select>
+  <label for="a">البلدية / العنوان</label><input id="a" name="address" required maxlength="200">
+  <label for="dlv">نوع التوصيل</label><select id="dlv"></select>
+  <label for="qty">عدد الباكات</label><select id="qty"><option>1</option><option>2</option><option>3</option></select>
+  <div class="sum">
+   <div><span>سعر المنتج</span><b id="pp"></b></div>
+   <div><span>سعر التوصيل</span><b id="sh"></b></div>
+   <div class="gt"><span>المجموع</span><span id="tot"></span></div>
+  </div>
+  <button class="btn">تأكيد الطلب ✅</button>
  </form>
- <div class="ok" id="ok"></div>
- <footer data-t="foot" style="padding-bottom:8px"></footer>
- <div style="text-align:center;padding-bottom:90px"><a href="admin.html" style="color:var(--mut);font-size:12px;opacity:.6;text-decoration:none">Admin</a></div>
+ <div class="ok" id="ok">✅ تم تسجيل طلبك، شكراً!<br>سنتصل بك قريباً لتأكيده 📞<br><a class="btn" id="wa" target="_blank" rel="noopener">أرسل الطلب عبر واتساب</a></div>
+
+ <footer>© جميع الحقوق محفوظة<br><a href="admin.html">الإدارة</a></footer>
 </div>
-<div class="sticky"><a href="#order" class="btn" data-t="cta"></a></div>
+<div class="sticky" id="sticky"><a href="#order" class="btn">اطلب الآن – <span class="pr"></span> دج</a></div>
 
 <script>
-/* ================= ✏️ MODIFIEZ ICI / عدّل هنا ================= */
-const CONFIG = {
-  // Vos photos : mettez les chemins/URLs (ex: "img/1.jpg") — ضع روابط أو مسارات صورك
-  images: ["img/1.jpg","img/2.jpg"],
-  price: 3900, oldPrice: 5900, currency: {ar:"دج", fr:"DA"},
-  whatsapp: "213XXXXXXXXX",          // votre numéro (sans +) — رقمك بدون +
-  supabaseUrl: "https://ifgajqynclqruungignf.supabase.co",                    // ex: https://xxxx.supabase.co
-  supabaseKey: "sb_publishable_WFCsqUHp4gGwKXBG3PutZg_YjJ2r0dD",                    // clé "anon public" — مفتاح anon public
-  delivery: [                         // Types & prix de livraison — أنواع وأسعار التوصيل
-    {ar:"توصيل للمنزل", fr:"Livraison à domicile", price:600},
-    {ar:"استلام من المكتب", fr:"Point relais (Stop desk)", price:400}
-  ],
-  webhook: "",                        // optionnel: Google Sheets / Make / Zapier URL
-  metaPixelId: "1046864331081045"     // ID du Pixel Facebook
+/* ========== ✏️ عدّل هنا ========== */
+const CONFIG={
+  price:2900,
+  whatsapp:"213XXXXXXXXX",   // رقمك بدون + (مثال: 213550000000)
+  supabaseUrl:"https://ifgajqynclqruungignf.supabase.co",
+  supabaseKey:"sb_publishable_WFCsqUHp4gGwKXBG3PutZg_YjJ2r0dD",
+  webhook:"",
+  metaPixelId:"1046864331081045",
+  images:["img/film.jpg","img/visor.jpg","img/water.jpg","img/gloves.jpg","img/touch.jpg"]
 };
-const TXT = {
- ar:{badge:"عرض الباك 🔥",title:"قفازات <span>LED</span> + 4 أنابيب صبّ",sub:"قفاز بدون أصابع بإضاءة LED على الإبهام والسبابة لتعمل بيدين حرّتين في الظلام، مع 4 أنابيب مرنة تسهّل صبّ زيت المحرك أو ماء المسح أو سائل التبريد بدون أي تسرّب.",cta:"اطلب الآن – الدفع عند الاستلام",
-  whyH:"لماذا تحتاجه في سيارتك؟",f1h:"إضاءة عند أطراف الأصابع",f1p:"مصباحان LED على الإبهام والسبابة يضيئان مكان العمل مباشرة، دون الحاجة لحمل مصباح يدوي.",f2h:"أنابيب مرنة بدون تسرّب",f2p:"رأس أزرق يُركَّب على فوهة القارورة وأنبوب مرن يتحرك في كل الاتجاهات لصبّ السوائل بدقة ودون فوضى.",f3h:"باك كامل بسعر واحد",f3p:"قفازات + 4 أنابيب في طلب واحد: كل ما تحتاجه لصيانة سيارتك بنفسك.",
-  descH:"وصف المنتج",desc:"اكتب هنا وصف المنتج بالعربية…\n• المحتوى: قفازات LED + 4 أنابيب صبّ\n• طريقة الاستعمال\n• المقاس والبطاريات",
-  t1:"🚚 التوصيل لـ 58 ولاية",t2:"💵 الدفع عند الاستلام",t3:"🛡️ ضمان الجودة",t4:"↩️ إمكانية الاستبدال",
-  orderH:"اطلب الآن",lName:"الاسم الكامل",lPhone:"رقم الهاتف",lWilaya:"الولاية",lAddr:"العنوان",lDelivery:"نوع التوصيل",lQty:"الكمية",pProd:"سعر المنتج:",pShip:"سعر التوصيل:",total:"المجموع الكلي:",submit:"تأكيد الطلب ✅",
-  ok:"شكراً لك! سنتصل بك قريباً لتأكيد طلبك 📞",foot:"© جميع الحقوق محفوظة"},
- fr:{badge:"Offre Pack 🔥",title:"Gants <span>LED</span> + 4 tubes verseurs",sub:"Gant sans doigts avec lampes LED sur le pouce et l'index pour travailler les mains libres dans le noir, plus 4 tubes flexibles pour verser huile moteur, lave-glace ou liquide de refroidissement sans en mettre partout.",cta:"Commander – Paiement à la livraison",
-  whyH:"Pourquoi en avez-vous besoin ?",f1h:"Lumière au bout des doigts",f1p:"Deux LED sur le pouce et l'index éclairent exactement là où vous travaillez, sans lampe de poche à tenir.",f2h:"Tubes flexibles sans fuite",f2p:"Une tête bleue qui se fixe sur le goulot et un tuyau flexible qui s'oriente partout pour verser avec précision.",f3h:"Pack complet, un seul prix",f3p:"Gants + 4 tubes en une seule commande : tout pour entretenir votre voiture vous-même.",
-  descH:"Description du produit",desc:"Écrivez ici la description du produit en français…\n• Contenu : gants LED + 4 tubes verseurs\n• Mode d'emploi\n• Taille et piles",
-  t1:"🚚 Livraison 58 wilayas",t2:"💵 Paiement à la livraison",t3:"🛡️ Qualité garantie",t4:"↩️ Échange possible",
-  orderH:"Commander maintenant",lName:"Nom complet",lPhone:"Téléphone",lWilaya:"Wilaya",lAddr:"Adresse",lDelivery:"Type de livraison",lQty:"Quantité",pProd:"Prix du produit :",pShip:"Frais de livraison :",total:"Total à payer :",submit:"Confirmer la commande ✅",
-  ok:"Merci ! Nous vous appellerons bientôt pour confirmer 📞",foot:"© Tous droits réservés"}
-};
-let L="ar";
+/* [الولاية, توصيل للمنزل, المكتب] — 0 = غير متوفر */
+const WIL=[["أدرار",1300,900],["الشلف",600,450],["الأغواط",950,600],["أم البواقي",800,450],["باتنة",800,450],["بجاية",800,450],["بسكرة",950,600],["بشار",1100,750],["البليدة",700,450],["البويرة",750,450],["تمنراست",1550,1100],["تبسة",900,500],["تلمسان",850,500],["تيارت",750,450],["تيزي وزو",750,450],["الجزائر",600,400],["الجلفة",900,600],["جيجل",800,450],["سطيف",800,450],["سعيدة",800,500],["سكيكدة",800,450],["سيدي بلعباس",750,450],["عنابة",800,450],["قالمة",800,450],["قسنطينة",800,450],["المدية",700,450],["مستغانم",750,450],["المسيلة",850,500],["معسكر",700,450],["ورقلة",950,600],["وهران",700,450],["البيض",1000,750],["إليزي",1550,1150],["برج بوعريريج",800,450],["بومرداس",750,450],["الطارف",850,500],["تندوف",1300,800],["تيسمسيلت",700,450],["الوادي",1000,600],["خنشلة",800,500],["سوق أهراس",800,500],["تيبازة",700,450],["ميلة",800,450],["عين الدفلى",450,300],["النعامة",1000,600],["عين تموشنت",750,450],["غرداية",1000,600],["غليزان",750,450],["تيميمون",1350,900],["برج باجي مختار",0,0],["أولاد جلال",900,550],["بني عباس",1100,900],["عين صالح",1550,1100],["عين قزام",0,0],["تقرت",950,600],["جانت",2200,1600],["المغير",950,600],["المنيعة",950,600],
+/* الولايات الجديدة 59-69: أسعار مؤقتة منسوخة من الولاية الأصلية، تأكد منها مع شركة التوصيل */
+["آفلو",950,600],["بريكة",800,450],["القنطرة",950,600],["بئر العاتر",900,500],["العريشة",850,500],["قصر الشلالة",750,450],["عين وسارة",900,600],["مسعد",900,600],["قصر البخاري",700,450],["بوسعادة",850,500],["الأبيض سيدي الشيخ",1000,750]];
+const TYPES=["توصيل للمنزل","استلام من المكتب"];
+
 const $=s=>document.querySelector(s);
-const WIL=[["Adrar",1300,900],["Chlef",600,450],["Laghouat",950,600],["Oum El Bouaghi",800,450],["Batna",800,450],["Bejaia",800,450],["Biskra",950,600],["Bechar",1100,750],["Blida",700,450],["Bouira",750,450],["Tamanrasset",1550,1100],["Tebessa",900,500],["Tlemcen",850,500],["Tiaret",750,450],["Tizi Ouzou",750,450],["Alger",600,400],["Djelfa",900,600],["Jijel",800,450],["Sétif",800,450],["Saida",800,500],["Skikda",800,450],["Sidi Bel Abbès",750,450],["Annaba",800,450],["Guelma",800,450],["Constantine",800,450],["Medea",700,450],["Mostaganem",750,450],["M'Sila",850,500],["Mascara",700,450],["Ouargla",950,600],["Oran",700,450],["El Bayadh",1000,750],["Illizi",1550,1150],["Bordj Bou Arreridj",800,450],["Boumerdes",750,450],["El Tarf",850,500],["Tindouf",1300,800],["Tissemsilt",700,450],["El Oued",1000,600],["Khenchela",800,500],["Souk Ahras",800,500],["Tipaza",700,450],["Mila",800,450],["Ain Defla",450,300],["Naama",1000,600],["Ain Temouchent",750,450],["Ghardaia",1000,600],["Relizane",750,450],["Timimoun",1350,900],["Bordj Badji Mokhtar",0,0],["Ouled Djellal",900,550],["Béni Abbès",1100,900],["In Salah",1550,1100],["In Guezzam",0,0],["Touggourt",950,600],["Djanet",2200,1600],["M'Ghair",950,600],["Meniaa",950,600]]; // [wilaya, domicile, stop desk] DA — 0 = non desservie
-$("#wil").innerHTML=WIL.map((w,i)=>`<option value="${w[0]}">${String(i+1).padStart(2,"0")} - ${w[0]}</option>`).join("");
-$("#wil").value="Alger";
-const dp=()=>WIL[$("#wil").selectedIndex][$("#dlv").selectedIndex+1];
-function render(){
-  const t=TXT[L],c=CONFIG.currency[L];
-  document.documentElement.lang=L;document.documentElement.dir=L==="ar"?"rtl":"ltr";
-  document.querySelectorAll("[data-t]").forEach(e=>{const v=t[e.dataset.t];if(v!==undefined)e.innerHTML=v});
-  $("#desc").textContent=t.desc;$("#ok").textContent=t.ok;
-  $("#price").textContent=CONFIG.price+" "+c;$("#old").textContent=CONFIG.oldPrice+" "+c;
-  $("#lang").textContent=L==="ar"?"Français":"العربية";
-  const dl=$("#dlv"),k=dl.selectedIndex<0?0:dl.selectedIndex;
-  const w=WIL[$("#wil").selectedIndex];
-  dl.innerHTML=CONFIG.delivery.map((o,i)=>`<option>${o[L]} — ${w[i+1]?w[i+1]+" "+c:(L==="ar"?"غير متوفر":"Indisponible")}</option>`).join("");dl.selectedIndex=k;
-  total();
+const dz=n=>n+" دج";
+document.querySelectorAll(".pr").forEach(e=>e.textContent=CONFIG.price);
+$("#wil").innerHTML='<option value="">اختر ولايتك</option>'+WIL.map((w,i)=>`<option value="${i}">${String(i+1).padStart(2,"0")} - ${w[0]}</option>`).join("");
+const ship=()=>{const w=WIL[$("#wil").value];return $("#wil").value===""?0:w[+$("#dlv").value+1]};
+function types(){
+  const i=$("#wil").value,k=$("#dlv").value||"0";
+  $("#dlv").innerHTML=TYPES.map((t,j)=>{const v=i===""?null:WIL[i][j+1];return `<option value="${j}">${t}${v===null?"":" — "+(v?dz(v):"غير متوفر")}</option>`}).join("");
+  $("#dlv").value=k;total();
 }
-function calc(){return CONFIG.price*$("#qty").value+dp()}
-function total(){const c=" "+CONFIG.currency[L];$("#pp").textContent=CONFIG.price*$("#qty").value+c;$("#sh").textContent=dp()?dp()+c:"—";$("#tot").textContent=calc()+c}
-$("#dlv").onchange=total;$("#wil").onchange=render;
-$("#qty").onchange=total;
-$("#lang").onclick=()=>{L=L==="ar"?"fr":"ar";render()};
-// Galerie
-const big=$("#big"),th=$("#thumbs");
+function total(){
+  const p=CONFIG.price*$("#qty").value,s=ship();
+  $("#pp").textContent=dz(p);$("#sh").textContent=s?dz(s):"—";$("#tot").textContent=dz(p+s);
+}
+$("#wil").onchange=types;$("#dlv").onchange=total;$("#qty").onchange=total;types();
+
 function gallery(list){
-  th.innerHTML="";
+  const th=$("#thumbs"),big=$("#big");th.innerHTML="";
   list.forEach((src,i)=>{const im=new Image();im.src=src;im.alt="";if(!i)im.className="on";
     im.onclick=()=>{big.src=src;[...th.children].forEach(x=>x.classList.remove("on"));im.classList.add("on")};th.appendChild(im)});
   big.src=list[0];
 }
 gallery(CONFIG.images);
-if(CONFIG.supabaseUrl)fetch(CONFIG.supabaseUrl+"/rest/v1/pack_images?select=url,slot&order=position.asc,id.asc",
-  {headers:{apikey:CONFIG.supabaseKey}})
-  .then(r=>r.ok?r.json():[]).then(rows=>{
-    const g=rows.filter(x=>!x.slot||x.slot==="gallery");if(g.length)gallery(g.map(x=>x.url));
-    ["feat1","feat2","feat3","banner","content","order"].forEach(k=>{const el=document.getElementById("img-"+k);
-      if(el)el.innerHTML=rows.filter(x=>x.slot===k).map(x=>`<img src="${x.url}" alt="" loading="lazy">`).join("")})}).catch(()=>{});
-// Commande
+const headers={apikey:CONFIG.supabaseKey};
+/* الصور المرفوعة من لوحة الإدارة تعوّض الصور الافتراضية */
+fetch(CONFIG.supabaseUrl+"/rest/v1/moto_images?select=url,slot&order=position.asc,id.asc",{headers})
+ .then(r=>r.ok?r.json():[]).then(rows=>{
+  const g=rows.filter(x=>x.slot==="gallery");if(g.length)gallery(g.map(x=>x.url));
+  ["feat1","feat2","feat3","banner","content","order"].forEach(k=>{
+    const list=rows.filter(x=>x.slot===k);if(!list.length)return;
+    const el=document.getElementById("img-"+k);el.innerHTML="";
+    list.forEach(x=>{const im=new Image();im.src=x.url;im.alt="";im.loading="lazy";el.appendChild(im)});
+  });
+ }).catch(()=>{});
+
+new IntersectionObserver(([e])=>$("#sticky").classList.toggle("hide",e.isIntersecting)).observe($("#form"));
+
 $("#form").onsubmit=async e=>{
   e.preventDefault();
-  const f=Object.fromEntries(new FormData(e.target)),o=CONFIG.delivery[$("#dlv").selectedIndex];
-  if(!dp()){alert(L==="ar"?"هذا النوع من التوصيل غير متوفر لولايتك":"Ce type de livraison n'est pas disponible pour votre wilaya.");return}
-  const d={name:f.name,phone:f.phone,wilaya:f.wilaya,address:f.address,qty:+f.qty,
-           delivery:o.fr,delivery_price:dp(),total:calc()};
+  const f=new FormData(e.target),phone=f.get("phone").replace(/[\s.-]/g,"");
+  if(!/^(0[5-7]\d{8}|0[2-4]\d{7}|\+213\d{8,9})$/.test(phone)){alert("رقم الهاتف غير صحيح");return}
+  if(!ship()){alert("هذا النوع من التوصيل غير متوفر لولايتك");return}
+  const i=+$("#wil").value;
+  const d={name:f.get("name").trim(),phone,wilaya:(i+1)+" - "+WIL[i][0],address:f.get("address").trim(),
+    qty:+$("#qty").value,delivery:TYPES[$("#dlv").value],delivery_price:ship(),total:CONFIG.price*$("#qty").value+ship()};
   const btn=e.target.querySelector("button");btn.disabled=true;
   try{
-    if(CONFIG.supabaseUrl){
-      const r=await fetch(CONFIG.supabaseUrl+"/rest/v1/orders_pack",{method:"POST",
-        headers:{apikey:CONFIG.supabaseKey,...(CONFIG.supabaseKey.startsWith("eyJ")?{Authorization:"Bearer "+CONFIG.supabaseKey}:{}),"Content-Type":"application/json",Prefer:"return=minimal"},
-        body:JSON.stringify(d)});
-      if(!r.ok)throw new Error(await r.text());
-    }
-  }catch(err){btn.disabled=false;alert(L==="ar"?"حدث خطأ، حاول مرة أخرى":"Une erreur est survenue, réessayez.");console.error(err);return}
-  if(window.fbq)fbq("track","Lead");
+    const r=await fetch(CONFIG.supabaseUrl+"/rest/v1/moto_orders",{method:"POST",
+      headers:{...headers,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify(d)});
+    if(!r.ok)throw new Error(await r.text());
+  }catch(err){console.error(err);btn.disabled=false;alert("حدث خطأ، حاول مرة أخرى");return}
+  if(window.fbq)fbq("track","Lead",{value:d.total,currency:"DZD"});
   if(CONFIG.webhook)fetch(CONFIG.webhook,{method:"POST",mode:"no-cors",body:JSON.stringify(d)}).catch(()=>{});
-  if(CONFIG.whatsapp&&!CONFIG.whatsapp.includes("X")){
-    const m=`Nouvelle commande / طلب جديد\n${d.name}\n${d.phone}\n${d.wilaya} - ${d.address}\n${d.delivery}\nQty: ${d.qty}\nTotal: ${d.total}`;
-    window.open("https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent(m),"_blank");
+  if(!CONFIG.whatsapp.includes("X")){
+    const m=`طلب جديد\n${d.name}\n${d.phone}\n${d.wilaya} - ${d.address}\n${d.delivery}\nالعدد: ${d.qty}\nالمجموع: ${dz(d.total)}`;
+    $("#wa").href="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent(m);$("#wa").style.display="inline-block";
   }
-  e.target.style.display="none";$("#ok").style.display="block";
+  e.target.style.display="none";$("#ok").style.display="block";$("#ok").scrollIntoView({block:"center"});
 };
-// Pixel Facebook
-if(CONFIG.metaPixelId){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src='https://connect.facebook.net/en_US/fbevents.js';s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script');fbq('init',CONFIG.metaPixelId);fbq('track','PageView')}
-render();
+if(CONFIG.metaPixelId){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',CONFIG.metaPixelId);fbq('track','PageView')}
 </script>
 </body>
 </html>
