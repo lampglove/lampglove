@@ -217,5 +217,25 @@ $("#form").onsubmit=async e=>{
 };
 if(CONFIG.metaPixelId){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',CONFIG.metaPixelId);fbq('track','PageView')}
 </script>
+<style>
+/* two gallery pictures side by side */
+.main.duo{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;background:none;border:0;overflow:visible;aspect-ratio:auto;height:auto}
+.main.duo img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;border-radius:16px}
+@media(min-width:800px){.main.duo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.wrap:has(>.hero .duo){max-width:1320px}.hero:has(.duo){grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+  const big=document.getElementById('big'),th=document.getElementById('thumbs'),main=big.parentElement;
+  const second=new Image();second.alt='';
+  const update=()=>{
+    const t=th.children;
+    if(t.length<2){second.remove();main.classList.remove('duo');th.style.display='';return}
+    second.src=t[1].src;main.appendChild(second);main.classList.add('duo');
+    th.style.display=t.length>2?'':'none';
+  };
+  new MutationObserver(update).observe(th,{childList:true});update();
+});
+</script>
 </body>
 </html>
